@@ -1,0 +1,148 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83D1EED6-33D1-447E-B72D-3561CB69B0A4}|democovay\\democovay.csproj|C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\quyluat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D1EED6-33D1-447E-B72D-3561CB69B0A4}|democovay\\democovay.csproj|solutionrelative:democovay\\quyluat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D1EED6-33D1-447E-B72D-3561CB69B0A4}|democovay\\democovay.csproj|c:\\m\u00E1y t\u00EDnh\\dhv_ai_doancuoikhoa_detai08_covay\\democovay\\democovay\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D1EED6-33D1-447E-B72D-3561CB69B0A4}|democovay\\democovay.csproj|solutionrelative:democovay\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D1EED6-33D1-447E-B72D-3561CB69B0A4}|democovay\\democovay.csproj|C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\nguoichoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D1EED6-33D1-447E-B72D-3561CB69B0A4}|democovay\\democovay.csproj|solutionrelative:democovay\\nguoichoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D1EED6-33D1-447E-B72D-3561CB69B0A4}|democovay\\democovay.csproj|C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{83D1EED6-33D1-447E-B72D-3561CB69B0A4}|democovay\\democovay.csproj|solutionrelative:democovay\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D1EED6-33D1-447E-B72D-3561CB69B0A4}|democovay\\democovay.csproj|C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\diem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D1EED6-33D1-447E-B72D-3561CB69B0A4}|democovay\\democovay.csproj|solutionrelative:democovay\\diem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D1EED6-33D1-447E-B72D-3561CB69B0A4}|democovay\\democovay.csproj|C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D1EED6-33D1-447E-B72D-3561CB69B0A4}|democovay\\democovay.csproj|solutionrelative:democovay\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D1EED6-33D1-447E-B72D-3561CB69B0A4}|democovay\\democovay.csproj|C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\toadoquanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D1EED6-33D1-447E-B72D-3561CB69B0A4}|democovay\\democovay.csproj|solutionrelative:democovay\\toadoquanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "quyluat.cs",
+              "DocumentMoniker": "C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\quyluat.cs",
+              "RelativeDocumentMoniker": "democovay\\quyluat.cs",
+              "ToolTip": "C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\quyluat.cs",
+              "RelativeToolTip": "democovay\\quyluat.cs",
+              "ViewState": "AQIAANIGAAAAAAAAAAAQwPoGAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-07T04:50:52.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\Form1.cs",
+              "RelativeDocumentMoniker": "democovay\\Form1.cs",
+              "ToolTip": "C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\Form1.cs",
+              "RelativeToolTip": "democovay\\Form1.cs",
+              "ViewState": "AQIAAK4AAAAAAAAAAAAkwMEAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-07T04:50:52.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "nguoichoi.cs",
+              "DocumentMoniker": "C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\nguoichoi.cs",
+              "RelativeDocumentMoniker": "democovay\\nguoichoi.cs",
+              "ToolTip": "C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\nguoichoi.cs",
+              "RelativeToolTip": "democovay\\nguoichoi.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-07T04:50:52.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\Form1.cs",
+              "RelativeDocumentMoniker": "democovay\\Form1.cs",
+              "ToolTip": "C:\\M\u00E1y t\u00EDnh\\democovay\\democovay\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\democovay\\democovay\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-07T04:50:52.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Diem.cs",
+              "DocumentMoniker": "C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\Diem.cs",
+              "RelativeDocumentMoniker": "democovay\\Diem.cs",
+              "ToolTip": "C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\Diem.cs",
+              "RelativeToolTip": "democovay\\Diem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-07T09:52:22.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\Program.cs",
+              "RelativeDocumentMoniker": "democovay\\Program.cs",
+              "ToolTip": "C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\Program.cs",
+              "RelativeToolTip": "democovay\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-07T07:20:48.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "toadoquanco.cs",
+              "DocumentMoniker": "C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\toadoquanco.cs",
+              "RelativeDocumentMoniker": "democovay\\toadoquanco.cs",
+              "ToolTip": "C:\\M\u00E1y t\u00EDnh\\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\\democovay\\democovay\\toadoquanco.cs",
+              "RelativeToolTip": "democovay\\toadoquanco.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAACcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-07T04:50:52.456Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 64,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

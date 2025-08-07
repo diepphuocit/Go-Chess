@@ -1,0 +1,31 @@
+D:\devc\democovay\democovay\bin\Debug\democovay.exe.config
+D:\devc\democovay\democovay\bin\Debug\democovay.exe
+D:\devc\democovay\democovay\bin\Debug\democovay.pdb
+D:\devc\democovay\democovay\obj\Debug\democovay.csproj.AssemblyReference.cache
+D:\devc\democovay\democovay\obj\Debug\democovay.csproj.SuggestedBindingRedirects.cache
+D:\devc\democovay\democovay\obj\Debug\democovay.Properties.Resources.resources
+D:\devc\democovay\democovay\obj\Debug\democovay.csproj.GenerateResource.cache
+D:\devc\democovay\democovay\obj\Debug\democovay.csproj.CoreCompileInputs.cache
+D:\devc\democovay\democovay\obj\Debug\democovay.exe
+D:\devc\democovay\democovay\obj\Debug\democovay.pdb
+D:\devc\democovay\democovay\obj\Debug\democovay.Form1.resources
+C:\Máy tính\democovay\democovay\bin\Debug\democovay.exe.config
+C:\Máy tính\democovay\democovay\bin\Debug\democovay.exe
+C:\Máy tính\democovay\democovay\bin\Debug\democovay.pdb
+C:\Máy tính\democovay\democovay\obj\Debug\democovay.csproj.AssemblyReference.cache
+C:\Máy tính\democovay\democovay\obj\Debug\democovay.Form1.resources
+C:\Máy tính\democovay\democovay\obj\Debug\democovay.Properties.Resources.resources
+C:\Máy tính\democovay\democovay\obj\Debug\democovay.csproj.GenerateResource.cache
+C:\Máy tính\democovay\democovay\obj\Debug\democovay.csproj.CoreCompileInputs.cache
+C:\Máy tính\democovay\democovay\obj\Debug\democovay.exe
+C:\Máy tính\democovay\democovay\obj\Debug\democovay.pdb
+C:\Máy tính\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\democovay\democovay\bin\Debug\democovay.exe.config
+C:\Máy tính\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\democovay\democovay\bin\Debug\democovay.exe
+C:\Máy tính\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\democovay\democovay\bin\Debug\democovay.pdb
+C:\Máy tính\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\democovay\democovay\obj\Debug\democovay.csproj.AssemblyReference.cache
+C:\Máy tính\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\democovay\democovay\obj\Debug\democovay.Form1.resources
+C:\Máy tính\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\democovay\democovay\obj\Debug\democovay.Properties.Resources.resources
+C:\Máy tính\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\democovay\democovay\obj\Debug\democovay.csproj.GenerateResource.cache
+C:\Máy tính\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\democovay\democovay\obj\Debug\democovay.csproj.CoreCompileInputs.cache
+C:\Máy tính\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\democovay\democovay\obj\Debug\democovay.exe
+C:\Máy tính\DHV_AI_DoAnCuoiKhoa_DeTai08_CoVay\democovay\democovay\obj\Debug\democovay.pdb
